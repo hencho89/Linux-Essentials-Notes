@@ -11,6 +11,7 @@ On my way to the LPI Linux Essentials (010-160)
 |---|---|---|
 | 6 | [קבלת עזרה](chapter-06-getting-help.md) | הושלם |
 | 7 | [ניווט במערכת הקבצים](chapter-07-navigating-the-filesystem.md) | הושלם |
-| 8 | ניהול קבצים ותיקיות | בקרוב |
+| 8 | [ניהול קבצים ותיקיות](chapter-08-managing-files.md) | הושלם |
+| 9 | ארכיון ודחיסה | בקרוב |
 
 </div>
